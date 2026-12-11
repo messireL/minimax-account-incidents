@@ -1,0 +1,28 @@
+name: Account incident report
+description: Report a MiniMax account/API access issue with redacted evidence
+body:
+  - type: markdown
+    attributes:
+      value: "Do not share API keys, tokens, emails, payment details or private IDs."
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: Symptom
+      options: ["Account status abnormal", "Logged out", "HTTP 401", "2049 invalid api key", "Other"]
+    validations:
+      required: true
+  - type: input
+    id: event_date
+    attributes:
+      label: Event date and timezone (approximate allowed)
+  - type: textarea
+    id: details
+    attributes:
+      label: Redacted details and supporting source
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Current outcome
+      options: ["Still affected", "Access restored (self-reported)", "Refund reported", "Unknown"]
