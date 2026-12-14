@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased] — 2026-12-14
+
+- Recorded a Reddit user's screenshot-based report of an alleged MiniMax “suspicious activity / User Agreement” suspension notice; marked the purported email unverified and kept this separate from other account reports.
+
 ## [Unreleased] — 2026-12-11
 
 - Updated public documentation scope: the repository contains incident evidence, official sources, technical context and privacy-safe reporting procedures.
