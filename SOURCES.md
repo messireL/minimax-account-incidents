@@ -22,3 +22,7 @@ External coverage and additional community links should be included only after c
 - [Official current MiniMax Open Platform terms (effective December 2, 2026)](https://platform.minimax.io/protocol/terms-of-service).
 - [Historical clause archive (secondary evidence)](https://nitpick.fyi/d/minimax.io/terms-4062ae7d/en).
 - [Targeted comparison and limitations](docs/TERMS_COMPARISON_2026-03-30_VS_2026-12-02.md).
+
+## Screenshot-based follow-up (reviewed 2026-12-14)
+
+- Public Reddit commenter `Familiar-Ad-2215` reportedly received a generic “suspicious activity / User Agreement” suspension email and instructions to contact `api@minimax.io`. Evidence is a **user-supplied screenshot of the comment**, not a verified original email. Direct comment permalink and posting timestamp are not independently confirmed. See [community evidence](docs/COMMUNITY_EVIDENCE.md) and [support communications](SUPPORT_RESPONSES.md). [Broader Reddit thread](https://www.reddit.com/r/MiniMax_AI/comments/1ygciyn/minimax_suspended_my_paid_annual_max_plan_401/) is provided for context only.
