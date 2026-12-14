@@ -43,3 +43,8 @@ Do not publish private message bodies, registered email addresses, UID/GID, API 
 - Keep claims classified as official statement, self-report, independently corroborated, or hypothesis.
 - Preserve the existing repository/documentation structure. Do not use any customer API key or change account settings.
 - A removed public file may remain accessible in Git history; do not promise complete historical erasure.
+
+
+## New evidence — 2026-12-14
+
+The account holder provided a screenshot of a Reddit comment from `Familiar-Ad-2215`. The commenter claims multiple identical email replies from MiniMax, quoting an alleged notice of “suspicious activity” and a temporary suspension with instructions to write `api@minimax.io`. The commenter reports no specific alleged violation or duration. Logged in [COMMUNITY_EVIDENCE.md](COMMUNITY_EVIDENCE.md), [INCIDENTS.md](../INCIDENTS.md), [SUPPORT_RESPONSES.md](../SUPPORT_RESPONSES.md), and [SOURCES.md](../SOURCES.md). This remains **one self-report**, with no independently verified original MiniMax email, exact comment permalink, timestamp, common root cause or outcome. No private screenshot or account identifiers committed.
