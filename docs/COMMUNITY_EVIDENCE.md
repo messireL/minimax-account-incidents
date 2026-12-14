@@ -30,3 +30,16 @@
 - **2026-12-09 07:59**: another participant `shermanxwz` claims their suspension and termination happened at roughly the same time. This is a **second self-report**, not independently verified.
 
 This expands the scope of publicly reported December cases, but does not establish a common cause, payment pattern, legal breach, or link to November ZDR.
+
+## Follow-up — claimed account-violation notice (reviewed 2026-12-14)
+
+- **Reporter:** Reddit display name `Familiar-Ad-2215`, visible in a user-supplied screenshot of a comment. The screenshot showed the relative age **“2 hours ago”**; the exact posting timestamp and direct comment permalink were not provided or independently verified. Do **not** substitute the screenshot review date for the comment posting date.
+- **Reported conduct:** The commenter says they emailed multiple MiniMax addresses and received apparently identical responses. Their assessment that responses were automated is **their opinion**, not independently confirmed.
+- **Verbatim excerpt attributed by the commenter to MiniMax:**
+
+  > We have detected suspicious activity on your account that violates our User Agreement. As a result, we have temporarily suspended your access to the relevant services. If you have any questions, you may submit a detailed description of your use case to api@minimax.io or API@minimax.io. Our review specialists will conduct a further, detailed assessment.
+
+- The commenter says no details of the alleged violation or duration of the temporary restriction were provided.
+- **Evidence status:** **single public user self-report with screenshot of a Reddit comment**, **not** an independently authenticated MiniMax email or an official public statement. The screenshot does **not** substantiate an actual contractual breach, a shared root cause across accounts, a refund, or an account recovery.
+- **Contextual discussion:** [r/MiniMax_AI paid annual MAX plan thread](https://www.reddit.com/r/MiniMax_AI/comments/1ygciyn/minimax_suspended_my_paid_annual_max_plan_401/). The comment's exact location in that thread is **unverified**; treat the linked thread as context only.
+- **Potential next evidence:** direct permalink and a voluntarily redacted original email with headers, only with the account holder's consent; never publish credentials or identifiers.
