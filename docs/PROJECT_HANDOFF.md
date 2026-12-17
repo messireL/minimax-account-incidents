@@ -1,4 +1,4 @@
-# Project handoff — 2026-12-11
+# Project handoff — 2026-12-17
 
 **Repository:** `messireL/minimax-account-incidents` (public); branch `main`.
 
@@ -48,3 +48,9 @@ Do not publish private message bodies, registered email addresses, UID/GID, API 
 ## New evidence — 2026-12-14
 
 The account holder provided a screenshot of a Reddit comment from `Familiar-Ad-2215`. The commenter claims multiple identical email replies from MiniMax, quoting an alleged notice of “suspicious activity” and a temporary suspension with instructions to write `api@minimax.io`. The commenter reports no specific alleged violation or duration. Logged in [COMMUNITY_EVIDENCE.md](COMMUNITY_EVIDENCE.md), [INCIDENTS.md](../INCIDENTS.md), [SUPPORT_RESPONSES.md](../SUPPORT_RESPONSES.md), and [SOURCES.md](../SOURCES.md). This remains **one self-report**, with no independently verified original MiniMax email, exact comment permalink, timestamp, common root cause or outcome. No private screenshot or account identifiers committed.
+
+## December 17 review
+
+The 2026-12-17 review summary reported Reddit updates dated December 14–16: continued loss of paid access, unanswered support emails, a marketing email received while a complaint remained unresolved, and the original poster's reported sharing of the case on X. Direct re-check on December 17 could not retrieve the Reddit thread or X post. These are provisional leads from the earlier review, not independently revalidated findings; exact dates, authors, unique case counts and outcomes require verification. The status history page returned an older cached view without December incident entries, so current official incident counts and absence of an account-related notice cannot be independently confirmed. No new verified recovery, refund or root cause is established by this update.
+
+See [community evidence](COMMUNITY_EVIDENCE.md) and [sources](../SOURCES.md). Do not promote provisional leads to confirmed incidents without source verification. Scheduled monitoring remains paused; manual reviews only unless the maintainer requests otherwise.
