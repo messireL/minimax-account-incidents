@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased] — 2026-12-17
+
+- Recorded provisional December 14–16 community follow-up and reported X publication, explicitly marking direct-source revalidation unavailable. No new confirmed account outcome or official incident count asserted.
+
 ## [Unreleased] — 2026-12-14
 
 - Recorded a Reddit user's screenshot-based report of an alleged MiniMax “suspicious activity / User Agreement” suspension notice; marked the purported email unverified and kept this separate from other account reports.
