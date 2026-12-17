@@ -43,3 +43,11 @@ This expands the scope of publicly reported December cases, but does not establi
 - **Evidence status:** **single public user self-report with screenshot of a Reddit comment**, **not** an independently authenticated MiniMax email or an official public statement. The screenshot does **not** substantiate an actual contractual breach, a shared root cause across accounts, a refund, or an account recovery.
 - **Contextual discussion:** [r/MiniMax_AI paid annual MAX plan thread](https://www.reddit.com/r/MiniMax_AI/comments/1ygciyn/minimax_suspended_my_paid_annual_max_plan_401/). The comment's exact location in that thread is **unverified**; treat the linked thread as context only.
 - **Potential next evidence:** direct permalink and a voluntarily redacted original email with headers, only with the account holder's consent; never publish credentials or identifiers.
+
+## Follow-up — 2026-12-17 (verification pending)
+
+The 2026-12-17 review summary reported Reddit updates dated December 14–16: continued loss of paid access, unanswered support emails, a marketing email received while a complaint remained unresolved, and the original poster's reported sharing of the case on X. Direct re-check on December 17 could not retrieve the Reddit thread or X post. These are provisional leads from the earlier review, not independently revalidated findings; exact dates, authors, unique case counts and outcomes require verification. The status history page returned an older cached view without December incident entries, so current official incident counts and absence of an account-related notice cannot be independently confirmed. No new verified recovery, refund or root cause is established by this update.
+
+- [Reddit discussion](https://www.reddit.com/r/MiniMax_AI/comments/1ygciyn/minimax_suspended_my_paid_annual_max_plan_401/)
+- [Reported X publication](https://x.com/sokuksoclean/status/2133342839798927483) — content and reach unverified.
+- [Official status history](https://status.minimax.io/history) — current December entries unavailable in re-check.
