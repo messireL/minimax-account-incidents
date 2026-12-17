@@ -26,3 +26,11 @@ External coverage and additional community links should be included only after c
 ## Screenshot-based follow-up (reviewed 2026-12-14)
 
 - Public Reddit commenter `Familiar-Ad-2215` reportedly received a generic “suspicious activity / User Agreement” suspension email and instructions to contact `api@minimax.io`. Evidence is a **user-supplied screenshot of the comment**, not a verified original email. Direct comment permalink and posting timestamp are not independently confirmed. See [community evidence](docs/COMMUNITY_EVIDENCE.md) and [support communications](SUPPORT_RESPONSES.md). [Broader Reddit thread](https://www.reddit.com/r/MiniMax_AI/comments/1ygciyn/minimax_suspended_my_paid_annual_max_plan_401/) is provided for context only.
+
+## December 17 follow-up — pending source verification
+
+- [Reddit discussion](https://www.reddit.com/r/MiniMax_AI/comments/1ygciyn/minimax_suspended_my_paid_annual_max_plan_401/) — unavailable on direct re-check.
+- [Reported X post](https://x.com/sokuksoclean/status/2133342839798927483) — unavailable on direct re-check; content and reach not verified.
+- [Official incident history](https://status.minimax.io/history) — cached view did not expose current December entries.
+
+See [community review](docs/COMMUNITY_EVIDENCE.md) for provisional leads and limitations.
